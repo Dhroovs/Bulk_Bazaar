@@ -112,7 +112,7 @@ Bulk Bazaar has been completely overhauled from a basic storefront into a **Comm
 
 ---
 
-### 💼 Vendor Operations Dashboard
+### 💼 Vendor Operations Dashboard:
 > Tailored control center for merchants to track inventory volume, view individual sales trends, and verify pending payouts.
 <p align="center">
   <img src="screenshots/vendor_dashboard.png" width="900" alt="Vendor Dashboard" />
