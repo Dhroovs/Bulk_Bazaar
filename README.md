@@ -72,7 +72,7 @@ Bulk Bazaar has been completely overhauled from a basic storefront into a **Comm
 
 ---
 
-### 🔍 Product Details & Verified Reviews
+### 🔍 Product Details & Verified Reviews:
 > Detail views featuring ratings, interactive verified purchaser reviews, and instant validation checks.
 <p align="center">
   <img src="screenshots/product_detail.png" width="900" alt="Product Details" />
