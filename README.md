@@ -31,7 +31,7 @@ Bulk Bazaar has been completely overhauled from a basic storefront into a **Comm
 ### 🏪 1. Multi-Vendor Marketplace Suite
 *   **Detailed Merchant Workspaces:** Dedicated dashboards for verified vendors to manage catalog listings, track real-time stock levels, and monitor earnings ledger entries.
 *   **Dynamic Commission Engine:** Automatic commission splits and platform deduction formulas calculate merchant net payouts when orders are completed..
-*   **Validation Registry:** Administrative interfaces allowing instant merchant approval, status changes, and personalized commission rate adjustments.
+*   **Validation Registry:** Administrative interfaces allowing instant merchant approval, status changes, and personalized commission rate adjustments..
 
 ### 📊 2. Real-Time Financial Analytics Node
 *   **Live Aggregations:** Summary stats including Gross Volume, Platform Earnings Escrow, Average Order Value, and active vendor headcounts.
