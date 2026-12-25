@@ -144,7 +144,7 @@ Bulk Bazaar has been completely overhauled from a basic storefront into a **Comm
 
 ---
 
-## ⚡ Setup & Local Development
+## ⚡ Setup & Local Development:
 
 ### 📋 Prerequisites
 *   **PHP:** >= 8.2
