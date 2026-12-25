@@ -62,7 +62,7 @@ Bulk Bazaar has been completely overhauled from a basic storefront into a **Comm
 
 ---
 
-## 📸 Premium Interface Showcase
+## 📸 Premium Interface Showcase:
 
 ### 🏠 Storefront Homepage
 > Elegant dark theme landing page showcasing product categories, active promotions, and custom glass cards.
